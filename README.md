@@ -50,12 +50,12 @@ Total: **5,006** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2024-12-23 | 0 | 1 | 0 | 2 | 0 | 4 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2024-12-24 | 0 | 1 | 0 | 2 | 0 | 4 |
 
 ## Release assets
 
@@ -64,6 +64,16 @@ Total: **5,006** lines of code across **40** files in the top 5 languages.
 | [B2SUMS.txt](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/B2SUMS.txt) | 343 B | `other` |
 | [mdcat-2.7.1-x86_64-pc-windows-msvc.zip](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
 | [mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/mdcat). **2** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.21.0` | ✅ latest |
+| Nix unstable | `2.20.2` | ⚠️ outdated |
+| Void | `2.19.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -74,4 +84,4 @@ Install metadata for mdcat lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:55:43Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:07:09Z._
