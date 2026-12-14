@@ -1,36 +1,10 @@
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: mdcat
+- repo: chocolatey
   binname: mdcat
   visiblename: mdcat
-  version: 2.19.0
-  origversion: 2.19.0_1
-  status: outdated
-  summary: Cat for markdown
-  maintainers:
-    - cinerea0@protonmail.com
-  licenses:
-    - MPL-2.0
-- repo: wikidata
-  srcname: Q107028412
-  visiblename: mdcat
-  version: 2.7.1
+  version: 1.1.0
   origversion: null
   status: outdated
-  summary: cat for Markdown
-  licenses:
-    - Mozilla Public License, version 2.0
-- repo: nix_stable_25_11
-  srcname: mdcat
-  visiblename: mdcat
-  version: 2.7.1
-  origversion: null
-  status: outdated
-  summary: cat for markdown
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MPL-2.0
+  summary: A cat tool for markdown
 - repo: alt_p11
   srcname: mdcat
   binnames:
@@ -53,8 +27,8 @@
     - mdcat
     - mdcat-debuginfo
   visiblename: mdcat
-  version: 2.20.1
-  origversion: 2.20.1-alt1
+  version: 2.20.2
+  origversion: 2.20.2-alt1
   status: outdated
   summary: cat for markdown
   maintainers:
@@ -68,8 +42,8 @@
   binname: mdcat
   visiblename: mdcat
   version: 2.20.2
-  origversion: 2.20.2-1
-  status: newest
+  origversion: 2.20.2-2
+  status: outdated
   summary: Sophisticated Markdown rendering for the terminal
   maintainers:
     - andreas_baumann@aur
@@ -81,19 +55,12 @@
   visiblename: mdcat-bin
   version: 2.20.2
   origversion: 2.20.2-1
-  status: newest
+  status: outdated
   summary: Fancy 'cat' for Markdown
   maintainers:
     - dominiquini@aur
   licenses:
     - MPL-2.0
-- repo: chocolatey
-  binname: mdcat
-  visiblename: mdcat
-  version: 1.1.0
-  origversion: null
-  status: outdated
-  summary: A cat tool for markdown
 - repo: freebsd
   srcname: sysutils/mdcat
   binname: mdcat
@@ -109,7 +76,7 @@
 - repo: homebrew
   srcname: mdcat
   visiblename: mdcat
-  version: 2.20.2
+  version: 2.21.0
   origversion: null
   status: newest
   summary: Show markdown documents on text terminals
@@ -126,7 +93,7 @@
   visiblename: mdcat
   version: 2.20.2
   origversion: null
-  status: newest
+  status: outdated
   summary: cat for markdown
   maintainers:
     - herbygillot@github
@@ -140,7 +107,7 @@
   visiblename: mingw-w64-clang-x86_64-mdcat
   version: 2.20.2
   origversion: 2.20.2-1
-  status: newest
+  status: outdated
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -150,7 +117,7 @@
   visiblename: mingw-w64-clang-aarch64-mdcat
   version: 2.20.2
   origversion: 2.20.2-1
-  status: newest
+  status: outdated
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -160,7 +127,7 @@
   visiblename: mingw-w64-ucrt-x86_64-mdcat
   version: 2.20.2
   origversion: 2.20.2-1
-  status: newest
+  status: outdated
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -197,6 +164,17 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MPL-2.0
+- repo: nix_stable_25_11
+  srcname: mdcat
+  visiblename: mdcat
+  version: 2.7.1
+  origversion: null
+  status: outdated
+  summary: cat for markdown
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MPL-2.0
 - repo: nix_stable_26_05
   srcname: mdcat
   visiblename: mdcat
@@ -213,7 +191,7 @@
   visiblename: mdcat
   version: 2.20.2
   origversion: null
-  status: newest
+  status: outdated
   summary: cat for markdown
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -225,7 +203,7 @@
   visiblename: mdcat
   version: 2.20.2
   origversion: null
-  status: newest
+  status: outdated
   summary: cat for markdown
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -245,9 +223,31 @@
   srcname: mdcat
   binname: mdcat
   visiblename: mdcat
-  version: 2.20.2
+  version: 2.21.0
   origversion: null
   status: newest
   summary: 'Fancy cat for Markdown: syntax highlighting, images, math, and Mermaid diagrams in your terminal'
   maintainers:
     - gouranga.das.khulna@gmail.com
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: mdcat
+  binname: mdcat
+  visiblename: mdcat
+  version: 2.19.0
+  origversion: 2.19.0_1
+  status: outdated
+  summary: Cat for markdown
+  maintainers:
+    - cinerea0@protonmail.com
+  licenses:
+    - MPL-2.0
+- repo: wikidata
+  srcname: Q107028412
+  visiblename: mdcat
+  version: 2.7.1
+  origversion: null
+  status: outdated
+  summary: cat for Markdown
+  licenses:
+    - Mozilla Public License, version 2.0
