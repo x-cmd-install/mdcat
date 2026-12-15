@@ -50,12 +50,12 @@ x install mdcat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2024-12-24 | 0 | 1 | 0 | 2 | 0 | 4 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2024-12-25 | 0 | 1 | 0 | 2 | 0 | 4 |
 
 ## Release 资产
 
@@ -64,16 +64,6 @@ x install mdcat
 | [B2SUMS.txt](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/B2SUMS.txt) | 343 B | `other` |
 | [mdcat-2.7.1-x86_64-pc-windows-msvc.zip](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
 | [mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mdcat) 上共有 **23** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.21.0` | ✅ latest |
-| Nix unstable | `2.20.2` | ⚠️ outdated |
-| Void | `2.19.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -84,4 +74,4 @@ mdcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T16:07:10Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:10:13Z._
