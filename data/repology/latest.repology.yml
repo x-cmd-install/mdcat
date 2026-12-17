@@ -1,10 +1,12 @@
-- repo: chocolatey
-  binname: mdcat
+- repo: wikidata
+  srcname: Q107028412
   visiblename: mdcat
-  version: 1.1.0
+  version: 2.7.1
   origversion: null
   status: outdated
-  summary: A cat tool for markdown
+  summary: cat for Markdown
+  licenses:
+    - Mozilla Public License, version 2.0
 - repo: alt_p11
   srcname: mdcat
   binnames:
@@ -41,9 +43,9 @@
   srcname: mdcat
   binname: mdcat
   visiblename: mdcat
-  version: 2.20.2
-  origversion: 2.20.2-2
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
   summary: Sophisticated Markdown rendering for the terminal
   maintainers:
     - andreas_baumann@aur
@@ -53,20 +55,27 @@
   srcname: mdcat-bin
   binname: mdcat-bin
   visiblename: mdcat-bin
-  version: 2.20.2
-  origversion: 2.20.2-1
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
   summary: Fancy 'cat' for Markdown
   maintainers:
     - dominiquini@aur
   licenses:
     - MPL-2.0
+- repo: chocolatey
+  binname: mdcat
+  visiblename: mdcat
+  version: 1.1.0
+  origversion: null
+  status: outdated
+  summary: A cat tool for markdown
 - repo: freebsd
   srcname: sysutils/mdcat
   binname: mdcat
   visiblename: sysutils/mdcat
   version: 2.7.1
-  origversion: 2.7.1_17
+  origversion: 2.7.1_18
   status: outdated
   summary: Cat for markdown
   maintainers:
@@ -242,12 +251,3 @@
     - cinerea0@protonmail.com
   licenses:
     - MPL-2.0
-- repo: wikidata
-  srcname: Q107028412
-  visiblename: mdcat
-  version: 2.7.1
-  origversion: null
-  status: outdated
-  summary: cat for Markdown
-  licenses:
-    - Mozilla Public License, version 2.0
