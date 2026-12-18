@@ -1,3 +1,16 @@
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: mdcat
+  binname: mdcat
+  visiblename: mdcat
+  version: 2.19.0
+  origversion: 2.19.0_1
+  status: outdated
+  summary: Cat for markdown
+  maintainers:
+    - cinerea0@protonmail.com
+  licenses:
+    - MPL-2.0
 - repo: wikidata
   srcname: Q107028412
   visiblename: mdcat
@@ -114,9 +127,9 @@
   srcname: mingw-w64-mdcat
   binname: mingw-w64-clang-x86_64-mdcat
   visiblename: mingw-w64-clang-x86_64-mdcat
-  version: 2.20.2
-  origversion: 2.20.2-1
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -124,9 +137,9 @@
   srcname: mingw-w64-mdcat
   binname: mingw-w64-clang-aarch64-mdcat
   visiblename: mingw-w64-clang-aarch64-mdcat
-  version: 2.20.2
-  origversion: 2.20.2-1
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -134,9 +147,9 @@
   srcname: mingw-w64-mdcat
   binname: mingw-w64-ucrt-x86_64-mdcat
   visiblename: mingw-w64-ucrt-x86_64-mdcat
-  version: 2.20.2
-  origversion: 2.20.2-1
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
   summary: Fancy cat for Markdown (mingw-w64)
   licenses:
     - spdx:MPL-2.0
@@ -210,9 +223,9 @@
 - repo: nix_unstable
   srcname: mdcat
   visiblename: mdcat
-  version: 2.20.2
+  version: 2.21.0
   origversion: null
-  status: outdated
+  status: newest
   summary: cat for markdown
   maintainers:
     - sandro.jaeckel@gmail.com
@@ -238,16 +251,3 @@
   summary: 'Fancy cat for Markdown: syntax highlighting, images, math, and Mermaid diagrams in your terminal'
   maintainers:
     - gouranga.das.khulna@gmail.com
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: mdcat
-  binname: mdcat
-  visiblename: mdcat
-  version: 2.19.0
-  origversion: 2.19.0_1
-  status: outdated
-  summary: Cat for markdown
-  maintainers:
-    - cinerea0@protonmail.com
-  licenses:
-    - MPL-2.0
