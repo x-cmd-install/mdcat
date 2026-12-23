@@ -40,7 +40,7 @@ Total: **5,006** lines of code across **40** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,408 · **Forks**: 106 · **Open issues**: 127 · **Contributors**: 22
+- **Stars**: 2,407 · **Forks**: 106 · **Open issues**: 127 · **Contributors**: 22
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **5,006** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2025-01-01 | 0 | 0 | 0 | 0 | 0 | 4 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 2 |
 
 ## Release assets
 
@@ -64,6 +64,16 @@ Total: **5,006** lines of code across **40** files in the top 5 languages.
 | [B2SUMS.txt](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/B2SUMS.txt) | 343 B | `other` |
 | [mdcat-2.7.1-x86_64-pc-windows-msvc.zip](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
 | [mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/mdcat). **8** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.21.0` | ✅ latest |
+| Nix unstable | `2.21.0` | ✅ latest |
+| Void | `2.19.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -74,4 +84,4 @@ Install metadata for mdcat lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:07:06Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:36:15Z._
