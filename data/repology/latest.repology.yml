@@ -1,25 +1,3 @@
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: mdcat
-  binname: mdcat
-  visiblename: mdcat
-  version: 2.19.0
-  origversion: 2.19.0_1
-  status: outdated
-  summary: Cat for markdown
-  maintainers:
-    - cinerea0@protonmail.com
-  licenses:
-    - MPL-2.0
-- repo: wikidata
-  srcname: Q107028412
-  visiblename: mdcat
-  version: 2.7.1
-  origversion: null
-  status: outdated
-  summary: cat for Markdown
-  licenses:
-    - Mozilla Public License, version 2.0
 - repo: alt_p11
   srcname: mdcat
   binnames:
@@ -251,3 +229,18 @@
   summary: 'Fancy cat for Markdown: syntax highlighting, images, math, and Mermaid diagrams in your terminal'
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Utilities
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: mdcat
+  binname: mdcat
+  visiblename: mdcat
+  version: 2.19.0
+  origversion: 2.19.0_1
+  status: outdated
+  summary: Cat for markdown
+  maintainers:
+    - cinerea0@protonmail.com
+  licenses:
+    - MPL-2.0
