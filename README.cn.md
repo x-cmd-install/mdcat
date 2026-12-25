@@ -40,7 +40,7 @@ x install mdcat
 
 ## 流行度
 
-- **Star**: 2,407 · **Fork**: 106 · **开放 issue**: 127 · **贡献者**: 22
+- **Star**: 2,406 · **Fork**: 106 · **开放 issue**: 127 · **贡献者**: 22
 
 ## 累计统计
 
@@ -50,12 +50,12 @@ x install mdcat
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last720d | 2025-01-04 | 0 | 0 | 0 | 0 | 0 | 2 |
 
 ## Release 资产
 
@@ -64,6 +64,16 @@ x install mdcat
 | [B2SUMS.txt](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/B2SUMS.txt) | 343 B | `other` |
 | [mdcat-2.7.1-x86_64-pc-windows-msvc.zip](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-pc-windows-msvc.zip) | 4.1 MiB | `native/win/x64` |
 | [mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/swsnr/mdcat/releases/download/mdcat-2.7.1/mdcat-2.7.1-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/mdcat) 上共有 **24** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.21.0` | ✅ latest |
+| Nix unstable | `2.21.0` | ✅ latest |
+| Void | `2.19.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -74,4 +84,4 @@ mdcat 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:43:45Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:24:37Z._
