@@ -1,28 +1,31 @@
-- repo: alt_p11
-  srcname: mdcat
-  binnames:
-    - mdcat
-    - mdcat-debuginfo
+- repo: chocolatey
+  binname: mdcat
   visiblename: mdcat
-  version: 2.19.0
-  origversion: 2.19.0-alt1
+  version: 1.1.0
+  origversion: null
   status: outdated
-  summary: cat for markdown
+  summary: A cat tool for markdown
+- repo: aur
+  srcname: mdcat-bin
+  binname: mdcat-bin
+  visiblename: mdcat-bin
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
+  summary: Fancy 'cat' for Markdown
   maintainers:
-    - amakeenk@altlinux.org
+    - dominiquini@aur
   licenses:
     - MPL-2.0
-  categories:
-    - Text tools
 - repo: altsisyphus
   srcname: mdcat
   binnames:
     - mdcat
     - mdcat-debuginfo
   visiblename: mdcat
-  version: 2.20.2
-  origversion: 2.20.2-alt1
-  status: outdated
+  version: 2.21.0
+  origversion: 2.21.0-alt1
+  status: newest
   summary: cat for markdown
   maintainers:
     - amakeenk@altlinux.org
@@ -42,25 +45,22 @@
     - andreas_baumann@aur
   licenses:
     - MPL-2.0
-- repo: aur
-  srcname: mdcat-bin
-  binname: mdcat-bin
-  visiblename: mdcat-bin
-  version: 2.21.0
-  origversion: 2.21.0-1
-  status: newest
-  summary: Fancy 'cat' for Markdown
+- repo: alt_p11
+  srcname: mdcat
+  binnames:
+    - mdcat
+    - mdcat-debuginfo
+  visiblename: mdcat
+  version: 2.19.0
+  origversion: 2.19.0-alt1
+  status: outdated
+  summary: cat for markdown
   maintainers:
-    - dominiquini@aur
+    - amakeenk@altlinux.org
   licenses:
     - MPL-2.0
-- repo: chocolatey
-  binname: mdcat
-  visiblename: mdcat
-  version: 1.1.0
-  origversion: null
-  status: outdated
-  summary: A cat tool for markdown
+  categories:
+    - Text tools
 - repo: freebsd
   srcname: sysutils/mdcat
   binname: mdcat
@@ -231,6 +231,30 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Utilities
+- repo: vaur
+  srcname: mdcat
+  binname: mdcat
+  visiblename: mdcat
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
+  summary: Sophisticated Markdown rendering for the terminal
+  maintainers:
+    - andreas_baumann@aur
+  licenses:
+    - MPL-2.0
+- repo: vaur
+  srcname: mdcat-bin
+  binname: mdcat-bin
+  visiblename: mdcat-bin
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
+  summary: Fancy 'cat' for Markdown
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MPL-2.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: mdcat
