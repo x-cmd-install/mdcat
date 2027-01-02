@@ -1,27 +1,3 @@
-- repo: vaur
-  srcname: mdcat-bin
-  binname: mdcat-bin
-  visiblename: mdcat-bin
-  version: 2.21.0
-  origversion: 2.21.0-1
-  status: newest
-  summary: Fancy 'cat' for Markdown
-  maintainers:
-    - dominiquini@aur
-  licenses:
-    - MPL-2.0
-- repo: vaur
-  srcname: mdcat
-  binname: mdcat
-  visiblename: mdcat
-  version: 2.21.0
-  origversion: 2.21.0-1
-  status: newest
-  summary: Sophisticated Markdown rendering for the terminal
-  maintainers:
-    - andreas_baumann@aur
-  licenses:
-    - MPL-2.0
 - repo: alt_p11
   srcname: mdcat
   binnames:
@@ -115,9 +91,9 @@
   srcname: textproc/mdcat
   binname: mdcat
   visiblename: mdcat
-  version: 2.20.2
+  version: 2.21.0
   origversion: null
-  status: outdated
+  status: newest
   summary: cat for markdown
   maintainers:
     - herbygillot@github
@@ -255,6 +231,30 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Utilities
+- repo: vaur
+  srcname: mdcat
+  binname: mdcat
+  visiblename: mdcat
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
+  summary: Sophisticated Markdown rendering for the terminal
+  maintainers:
+    - andreas_baumann@aur
+  licenses:
+    - MPL-2.0
+- repo: vaur
+  srcname: mdcat-bin
+  binname: mdcat-bin
+  visiblename: mdcat-bin
+  version: 2.21.0
+  origversion: 2.21.0-1
+  status: newest
+  summary: Fancy 'cat' for Markdown
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MPL-2.0
 - repo: void_x86_64
   subrepo: x86_64
   srcname: mdcat
